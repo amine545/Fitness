@@ -23,7 +23,7 @@ function plank() {
 </ol>
 <br/>
             <br/>
-<img className="img77"src="https://thumbs.gfycat.com/OpulentZanyBumblebee-size_restricted.gif"/>
+<img className="img77"src="https://i.pinimg.com/originals/71/39/d1/7139d152892319a5f61b64bab693c685.gif"/>
 <br/>
             <br/>
         </div>

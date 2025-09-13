@@ -23,7 +23,7 @@ function lunges() {
  </ol>
  <br/>
             <br/>
- <img className="img77" src="https://thumbs.gfycat.com/InferiorFalseGalago-small.gif"/> 
+ <img className="img77" src="https://cdn.jefit.com/assets/img/exercises/gifs/136.gif"/> 
  <br/>
             <br/>
         </div>

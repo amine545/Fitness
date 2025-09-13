@@ -20,7 +20,7 @@ function kpu() {
 </ol>
 <br/>
             <br/>
-<img className="img77" src="https://thumbs.gfycat.com/SizzlingUnlinedArchaeocete-size_restricted.gif?fbclid=IwAR2ttxJ8TMGQJArsPxL6ckJeA4VOQy8uXZCSMWgAirkLd-lHuotgi_o4WuU"/>
+<img className="img77" src="https://www.saga.co.uk/helix-contentlibrary/exceptional/2023/09/knee-down-pushup.gif?sc=max&mw=800&h=450&la=en&h=365&w=480&hash=91EE5F30120B39E3846D907D9BDFDD13"/>
 <br/>
             <br/>
         </div>

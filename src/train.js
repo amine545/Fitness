@@ -12,13 +12,16 @@ function train() {
         <br/>
         <br/>
         <Pick/>
+         <br></br>
         <br/>
         <br/>
         <Trainnav/>
-        <br/>
+    
         <br/>
         <AddTodo/>
+        
     <VisibleTodoList />
+    <br></br>
     <Footer />
         </div>
     )

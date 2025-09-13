@@ -26,7 +26,13 @@ const result =
 ); 
     return (
       <div>
+    
       <input className='inp' value = {search} placeholder=" Search  Your Exercices .."  onChange={(e) => setSearch(e.target.value)}/>
+       <br></br>
+        <br></br>
+         <br></br>
+          <br></br>
+          
       <div className='grid-container'>
      
       {filteredEx.map (comp =>  (
@@ -34,6 +40,7 @@ const result =
     )         
           )  }
 </div>
+
         </div>
     )
 }

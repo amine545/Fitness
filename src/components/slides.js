@@ -20,7 +20,7 @@ const CarouselPage = () => {
     <li id="carousel__slide2"
         tabindex="0"
         class="carousel__slide">
-      <div class="carousel__snapper"><img style={{width:'100%' , height:'100%'}}  src='https://blog.hdwallsource.com/wp-content/uploads/2016/04/fitness-girl-hd-wallpaper-51318-53016-hd-wallpapers.jpg'/></div>
+      <div class="carousel__snapper"><img style={{width:'100%' , height:'100%'}}  src='https://www.dmoose.com/cdn/shop/articles/feature-image_87a28752-6da3-4be8-8814-d5221236136d.jpg?v=1676644951'/></div>
       <a href="#carousel__slide1"
          class="carousel__prev">Go to previous slide</a>
       <a href="#carousel__slide3"
@@ -38,7 +38,7 @@ const CarouselPage = () => {
     <li id="carousel__slide4"
         tabindex="0"
         class="carousel__slide">
-      <div class="carousel__snapper"><img style={{width:'100%' , height:'100%'}}  src='https://wallpapershome.com/images/wallpapers/girl-3840x2160-fitness-exercise-gym-dumbbells-workout-sportswear-11081.jpg'/></div>
+      <div class="carousel__snapper"><img style={{width:'100%' , height:'100%'}}  src='https://thumbs.dreamstime.com/b/muscular-man-showing-muscles-gym-strong-male-bodybuilder-172794636.jpg'/></div>
       <a href="#carousel__slide3"
          class="carousel__prev">Go to previous slide</a>
       <a href="#carousel__slide5"
